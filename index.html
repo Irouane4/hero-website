@@ -1,0 +1,637 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="HERO - Hydro Environmental Resilience Optimization : solution AgriTech marocaine pour irriguer, drainer, stocker et surveiller l'eau agricole."/>
+<title>HERO | From Soil to Solution</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#12204B",
+                        "secondary": "#1C74B6",
+                        "tertiary": "#81D742",
+                        "background": "#F2F5F7",
+                        "on-background": "#181C1E",
+                        "surface": "#FFFFFF",
+                        "on-surface": "#181C1E",
+                        "surface-variant": "#E0E3E5",
+                        "on-surface-variant": "#45464F",
+                        "outline": "#767680",
+                        "outline-variant": "#C6C6D0",
+                        "primary-container": "#12204B",
+                        "on-primary-container": "#7C88B9",
+                        "secondary-container": "#70B8FF",
+                        "on-secondary-container": "#004877",
+                        "tertiary-container": "#0F2900",
+                        "on-tertiary-container": "#4D9C00",
+                        "surface-container-low": "#F1F4F6",
+                        "surface-container": "#EBEEF0",
+                        "surface-container-high": "#E5E9EB",
+                        "surface-container-highest": "#E0E3E5",
+                        "surface-container-lowest": "#FFFFFF",
+                        "primary-fixed-dim": "#B8C4F9",
+                        "tertiary-fixed-dim": "#86DC47",
+                        "tertiary-fixed": "#A0F960"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "sm": "0.125rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "margin": "48px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+	        body { font-family: 'Inter', sans-serif; }
+	        h1, h2, h3, h4, h5, h6, .font-headline-xl, .font-headline-lg, .font-headline-md { font-family: 'Space Grotesk', sans-serif; }
+            .scroll-story-cinema {
+                position: sticky;
+                top: 56px;
+                height: min(66vh, 620px);
+                min-height: 500px;
+                isolation: isolate;
+                background:
+                    radial-gradient(circle at 18% 16%, rgba(28, 116, 182, 0.34), transparent 34%),
+                    radial-gradient(circle at 80% 86%, rgba(129, 215, 66, 0.18), transparent 32%),
+                    #0d183b;
+            }
+            .scroll-story-track {
+                height: calc(560vh + min(66vh, 620px));
+            }
+            .scroll-story-visual {
+                opacity: 0;
+                transform: none;
+                transition: none;
+            }
+            .scroll-story-visual.is-active {
+                opacity: 1;
+            }
+            .scroll-story-copy {
+                opacity: 0;
+                transform: none;
+                pointer-events: none;
+                transition: opacity 180ms ease;
+                text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+            }
+            .scroll-story-copy.is-active {
+                opacity: 1;
+                pointer-events: auto;
+            }
+            .scroll-story-marker {
+                opacity: 1;
+                transform: scale(1);
+                transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+            }
+            .scroll-story-marker.is-active {
+                background: #81D742;
+                border-color: #81D742;
+                box-shadow: 0 0 0 6px rgba(129, 215, 66, 0.16);
+            }
+            .scroll-story-mobile-card {
+                opacity: 1;
+                transform: none;
+            }
+            @media (max-width: 1023px) {
+                .scroll-story-cinema {
+                    height: auto;
+                    min-height: 0;
+                    position: static;
+                }
+                .scroll-story-track {
+                    height: auto;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .scroll-story-visual,
+                .scroll-story-copy,
+                .scroll-story-marker,
+                .scroll-story-mobile-card {
+                    transition: none;
+                    transform: none;
+                }
+            }
+	    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-12">
+<!-- TopNavBar Component -->
+<nav class="fixed top-0 w-full z-50 border-b border-surface-variant bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 md:px-12 py-1">
+<div class="flex-1 flex items-center">
+    <a href="index.html">
+        <img src="hero-logo.png" alt="Logo HERO" class="h-10 w-auto object-contain hover:scale-105 transition-transform">
+    </a>
+</div>
+<div class="hidden md:flex gap-8 items-center justify-center">
+	<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md transition-colors duration-200" href="index.html">Accueil</a>
+<a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md transition-colors duration-200" href="about.html">À Propos</a>
+<a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex-1 hidden md:block"></div>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative bg-primary text-on-primary overflow-hidden border-b border-surface-variant">
+<div class="absolute inset-0 z-0">
+<img alt="Lush green urban park with water features" class="w-full h-full object-cover opacity-30 mix-blend-overlay" data-alt="A bright, beautiful urban park with thriving greenery and clear water features, showcasing sustainable urban living, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2sWdrnZZ3Axg5KJE_UH2DdapANu_ShC946YTSxzr7i2HfRVCIeUucH62uvY3nGWdVuyxmIyLXMfSd0Nmvq9eNL8PnZowbV1sX_Jyl8EC4iRP2nOFl2_8MN030lKloQcsrx_pZTAzQl1TL40mp4R_pILW2fjbBg3kV4K4WEY7Nokh7lOPDzvookH3PXbnfgructajwHokC8xM1q1-jrF4Eg3AtTAQvyi-ZkV4V3fwW2LThViDxRvABD88zrDPavf3GpgclfYlT3Fvx"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin py-32 flex flex-col items-center text-center">
+<div class="w-full max-w-4xl space-y-stack-lg">
+	<div class="inline-flex items-center justify-center gap-2 px-3 py-1 rounded-sm bg-surface/10 border border-outline-variant/40 text-primary-fixed-dim font-body text-label-sm uppercase tracking-widest">
+                            HERO - Hydro Environmental Resilience Optimization
+                        </div>
+	<h1 class="font-headline text-headline-xl text-surface">
+	                        From Soil to Solution.
+	                    </h1>
+	<p class="font-body text-body-lg text-primary-fixed-dim mx-auto max-w-2xl">
+	                        Un bouclier contre les crises hydriques : une solution marocaine qui combine irrigation automatisée, drainage intelligent, stockage de l'eau excédentaire, énergie solaire et suivi numérique.
+	                    </p>
+<div class="flex justify-center gap-stack-md pt-stack-sm">
+	<a href="#solution" class="px-6 py-3 bg-secondary text-surface rounded font-label-md text-label-md hover:bg-secondary/90 transition-all duration-300 flex items-center gap-2 group">
+		                            Découvrir HERO
+	                            <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+	</a>
+	<a href="contact.html#contact-form" class="px-6 py-3 border border-outline-variant text-surface rounded font-label-md text-label-md hover:bg-surface/10 transition-all duration-300">
+		                            Demander une consultation
+	                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="bg-surface-container-lowest border-b border-surface-variant py-8">
+<div class="max-w-container-max mx-auto px-margin flex flex-wrap justify-center md:justify-between items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">verified</span>
+	<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">AgriTech marocaine basée à Casablanca</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">eco</span>
+	<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Irrigation, drainage et stockage intégrés</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+	<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Monitoring IoT et autonomie solaire</span>
+</div>
+</div>
+</section>
+<!-- HERO Solution Grid -->
+<section id="solution" class="py-24 bg-background">
+<div class="max-w-container-max mx-auto px-margin">
+<div class="mb-16 max-w-3xl">
+<span class="font-body text-label-sm uppercase tracking-widest text-secondary">Notre solution</span>
+<h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-4">Une plateforme contre le manque et l'excès d'eau</h2>
+<p class="font-body text-body-lg text-on-surface-variant">HERO protège les cultures contre deux risques opposés : la sécheresse et la saturation du sol. Le système irrigue quand la terre manque d'eau, draine quand elle en reçoit trop, puis valorise l'eau récupérée.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Flood Mitigation Card -->
+<div class="md:col-span-2 bg-surface rounded border border-surface-variant p-8 flex flex-col justify-between group hover:border-secondary transition-colors relative overflow-hidden">
+<div class="absolute right-0 top-0 w-64 h-64 bg-secondary-container/20 rounded-bl-full -z-10 group-hover:scale-110 transition-transform duration-700"></div>
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant mb-4">rainy</span>
+<h3 class="font-headline text-headline-md text-on-surface mb-2">Drainage intelligent</h3>
+<p class="font-body text-body-md text-on-surface-variant max-w-md">Quand le sol est saturé, HERO évacue l'excès d'eau vers un circuit de collecte au lieu de laisser les parcelles se dégrader. L'eau devient une ressource disponible, pas une perte.</p>
+</div>
+<div class="flex items-end justify-between">
+<div>
+<span class="block font-body text-label-sm text-on-surface-variant uppercase mb-1">Réservoir cible</span>
+<span class="font-headline text-headline-lg text-on-surface">250-300 L</span>
+<span class="font-body text-body-md text-on-surface-variant">/ kit</span>
+</div>
+</div>
+</div>
+<!-- Drought Card -->
+<div class="bg-surface rounded border border-surface-variant p-8 flex flex-col justify-between group hover:border-secondary transition-colors relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-tertiary-fixed/20 rounded-bl-full -z-10 group-hover:scale-110 transition-transform duration-700"></div>
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant mb-4">park</span>
+<h3 class="font-headline text-headline-md text-on-surface mb-2">Irrigation automatisée</h3>
+<p class="font-body text-body-md text-on-surface-variant">Lorsque l'humidité baisse, la Smart-Box active les pompes et électrovannes pour irriguer directement les racines par goutte-à-goutte.</p>
+</div>
+<div>
+<span class="block font-body text-label-sm text-on-surface-variant uppercase mb-1">Kit pilote</span>
+<span class="font-headline text-headline-md text-secondary">100 m²</span>
+</div>
+</div>
+<!-- Smart Monitoring Card -->
+<div class="bg-primary text-surface rounded p-8 flex flex-col justify-between col-span-1 md:col-span-3 mt-6 transition-all duration-500 hover:shadow-xl">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="w-full md:w-1/2">
+<span class="material-symbols-outlined text-4xl text-secondary-container mb-4">sensors</span>
+<h3 class="font-headline text-headline-md mb-2">Suivi numérique en temps réel</h3>
+<p class="font-body text-body-md text-primary-fixed-dim mb-6">L'application mobile centralise l'humidité du sol, le niveau d'eau, la pluie, l'historique et les alertes pour aider les agriculteurs, coopératives et institutions à piloter chaque parcelle.</p>
+	<a href="#processus" class="inline-flex px-4 py-2 border border-outline-variant text-surface rounded font-label-sm text-label-sm hover:bg-surface/10 transition-all duration-300">
+		                                    Voir le processus
+	                                </a>
+</div>
+<div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+<div class="bg-surface/5 rounded p-4 border border-outline-variant/30 hover:bg-surface/10 transition-colors">
+<span class="block font-body text-label-sm text-primary-fixed-dim mb-1">Énergie</span>
+<span class="font-headline text-headline-lg text-surface">50 W</span>
+</div>
+<div class="bg-surface/5 rounded p-4 border border-outline-variant/30 hover:bg-surface/10 transition-colors">
+<span class="block font-body text-label-sm text-primary-fixed-dim mb-1">Data</span>
+<span class="font-headline text-headline-lg text-surface">Temps réel</span>
+</div>
+<div class="bg-surface/5 rounded p-4 border border-outline-variant/30 col-span-2 flex items-center justify-between hover:bg-surface/10 transition-colors">
+<div>
+<span class="block font-body text-label-sm text-primary-fixed-dim mb-1">Innovation</span>
+<span class="font-body text-body-md text-tertiary">Irrigation + drainage + stockage</span>
+</div>
+<span class="material-symbols-outlined text-tertiary animate-pulse">check_circle</span>
+</div>
+</div>
+</div>
+</div>
+		</div>
+		</div>
+		</section>
+    <!-- Technical Sheet Section -->
+    <section id="fiche-technique" class="py-24 bg-surface">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="mb-14 max-w-3xl">
+                <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Fiche technique</span>
+                <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-4">Les composants du Kit HERO 100 m²</h2>
+                <p class="font-body text-body-lg text-on-surface-variant">Une architecture compacte qui associe hydraulique, capteurs, énergie solaire et logique de décision dans un système simple à installer et maintenir.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">memory</span>
+                    <h3 class="font-headline text-headline-md mb-2">Smart-Box HERO</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">ESP32/Arduino et algorithme de décision pour automatiser irrigation et drainage.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">sensors</span>
+                    <h3 class="font-headline text-headline-md mb-2">Capteurs</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Humidité du sol, niveau d'eau et pluie pour suivre l'état réel de la parcelle.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">water_pump</span>
+                    <h3 class="font-headline text-headline-md mb-2">Pompes & vannes</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Pompes et électrovannes dédiées aux cycles d'irrigation et de drainage.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">account_tree</span>
+                    <h3 class="font-headline text-headline-md mb-2">Réseau hydraulique</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Goutte-à-goutte, drains et collecteurs pour distribuer ou récupérer l'eau.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-tertiary text-3xl mb-4">water</span>
+                    <h3 class="font-headline text-headline-md mb-2">Réservoir</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Stockage de 250 à 300 L pour valoriser l'eau excédentaire en période sèche.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-tertiary text-3xl mb-4">solar_power</span>
+                    <h3 class="font-headline text-headline-md mb-2">Énergie solaire</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Panneau 50 W et batterie pour renforcer l'autonomie sur le terrain.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6 md:col-span-2">
+                    <span class="material-symbols-outlined text-tertiary text-3xl mb-4">dashboard</span>
+                    <h3 class="font-headline text-headline-md mb-2">Application mobile</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Tableau de bord, alertes, historique et abonnement data premium pour optimiser les décisions agricoles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offres" class="py-24 bg-background">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="mb-14 max-w-3xl">
+                <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Offres commerciales</span>
+                <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-4">Des kits adaptés aux pilotes, exploitations et programmes agricoles</h2>
+                <p class="font-body text-body-lg text-on-surface-variant">HERO se déploie progressivement : démonstration sur 100 m², kit standard, puis configuration Pro pour les besoins multi-capteurs et les tableaux de bord avancés.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-surface rounded-lg border border-surface-variant p-8">
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Pilot 100 m²</span>
+                    <h3 class="font-headline text-headline-md mt-4 mb-2">Kit de démonstration</h3>
+                    <p class="font-headline text-headline-lg text-on-surface mb-4">10 900 DH</p>
+                    <p class="font-body text-body-md text-on-surface-variant">Pour tester HERO sur une parcelle pilote, valider le cycle eau-sol et former les premiers utilisateurs.</p>
+                </div>
+                <div class="bg-primary text-surface rounded-lg border border-secondary/40 p-8 shadow-xl shadow-primary/10">
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary-container">Standard 100 m²</span>
+                    <h3 class="font-headline text-headline-md mt-4 mb-2">Kit agricole complet</h3>
+                    <p class="font-headline text-headline-lg mb-4">11 900 DH</p>
+                    <p class="font-body text-body-md text-primary-fixed-dim">Garantie 1 an, application standard, installation et base technique pour petites exploitations.</p>
+                </div>
+                <div class="bg-surface rounded-lg border border-surface-variant p-8">
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary">HERO Pro</span>
+                    <h3 class="font-headline text-headline-md mt-4 mb-2">Multi-kits & reporting</h3>
+                    <p class="font-headline text-headline-lg text-on-surface mb-4">Sur devis</p>
+                    <p class="font-body text-body-md text-on-surface-variant">Pour coopératives, serres, institutions et espaces verts avec multi-capteurs et tableau de bord avancé.</p>
+                </div>
+            </div>
+            <div class="mt-6 bg-surface rounded-lg border border-surface-variant p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <div>
+                    <h3 class="font-headline text-headline-md text-on-surface">Abonnement Data</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Historique, alertes et optimisation IA pour un pilotage plus précis.</p>
+                </div>
+                <p class="font-headline text-headline-md text-secondary">49 à 99 DH/mois</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance Snapshot Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                <div>
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Repères financiers</span>
+                    <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-4">Un modèle pilote lisible et mesurable</h2>
+                    <p class="font-body text-body-md text-on-surface-variant">Les premiers indicateurs structurent le passage du prototype vers les kits pilotes et la commercialisation.</p>
+                </div>
+                <div class="lg:col-span-2 grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="bg-background rounded-lg border border-surface-variant p-5">
+                        <span class="block font-body text-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Coût de revient</span>
+                        <span class="font-headline text-headline-md text-on-surface">7 744 DH</span>
+                    </div>
+                    <div class="bg-background rounded-lg border border-surface-variant p-5">
+                        <span class="block font-body text-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Marge brute</span>
+                        <span class="font-headline text-headline-md text-on-surface">4 156 DH</span>
+                    </div>
+                    <div class="bg-background rounded-lg border border-surface-variant p-5">
+                        <span class="block font-body text-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Seuil</span>
+                        <span class="font-headline text-headline-md text-on-surface">~2 kits/mois</span>
+                    </div>
+                    <div class="bg-background rounded-lg border border-surface-variant p-5">
+                        <span class="block font-body text-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Prévision 2027</span>
+                        <span class="font-headline text-headline-md text-on-surface">297 500 DH</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+		    <!-- Scroll Story Section -->
+			    <section id="processus" class="bg-primary text-surface border-y border-surface-variant py-24" data-scroll-story-section>
+	        <div class="max-w-container-max mx-auto px-6 md:px-margin">
+	            <div class="max-w-3xl mb-12">
+	                <span class="font-body text-label-sm uppercase tracking-widest text-secondary-container">Processus intelligent</span>
+	                <h2 class="font-headline text-headline-lg mt-3 mb-4">Comment fonctionne le système</h2>
+	                <p class="font-body text-body-lg text-primary-fixed-dim">
+		                    Suivez le parcours de l'eau dans HERO : collecte, filtration, stockage, capteurs, décision automatique, irrigation, drainage et autonomie solaire.
+	                </p>
+	            </div>
+	
+			            <div class="scroll-story-track hidden lg:block" data-scroll-story-track>
+					                <div class="scroll-story-cinema overflow-hidden rounded-lg border border-outline-variant/30 shadow-2xl shadow-black/30" data-scroll-story-cinema>
+		                    <div class="grid h-full grid-cols-[72px_minmax(0,1fr)] bg-primary">
+		                        <aside class="relative border-r border-surface/10 bg-primary/95">
+		                            <div class="absolute left-1/2 top-10 bottom-10 w-px -translate-x-1/2 bg-surface/20"></div>
+		                            <div class="absolute left-1/2 top-10 bottom-10 w-px -translate-x-1/2 origin-top bg-tertiary" data-story-progress style="transform: scaleY(0);"></div>
+		                            <div class="absolute inset-y-8 left-0 right-0 z-10 flex flex-col items-center justify-between" data-story-markers>
+		                                <button type="button" data-story-marker="0" class="scroll-story-marker is-active h-9 w-9 rounded-full border border-tertiary bg-tertiary text-[11px] font-semibold text-primary">01</button>
+		                                <button type="button" data-story-marker="1" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">02</button>
+		                                <button type="button" data-story-marker="2" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">03</button>
+		                                <button type="button" data-story-marker="3" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">04</button>
+		                                <button type="button" data-story-marker="4" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">05</button>
+		                                <button type="button" data-story-marker="5" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">06</button>
+		                                <button type="button" data-story-marker="6" class="scroll-story-marker h-9 w-9 rounded-full border border-surface/25 bg-primary text-[11px] font-semibold text-primary-fixed-dim">07</button>
+		                            </div>
+		                        </aside>
+		                        <div class="relative overflow-hidden bg-primary">
+		                            <img data-story-visual src="assets/scroll-story/01-rainwater-collection.png" alt="Collecte des eaux pluviales" class="scroll-story-visual is-active absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/02-initial-filtration.png" alt="Filtration initiale" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/03-underground-storage.png" alt="Stockage souterrain intelligent" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/04-sensor-monitoring.png" alt="Mesure par capteurs" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/05-automatic-control.png" alt="Décision automatique" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/06-drip-irrigation.png" alt="Irrigation goutte-à-goutte" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <img data-story-visual src="assets/scroll-story/07-closed-loop-resilience.png" alt="Réutilisation et résilience" class="scroll-story-visual absolute inset-0 h-full w-full object-cover">
+		                            <div class="absolute inset-0 bg-gradient-to-r from-primary/18 via-transparent to-primary/22"></div>
+		                            <div class="absolute left-8 top-8 z-10 flex items-center gap-4">
+		                                <span class="h-2 w-2 rounded-full bg-tertiary shadow-[0_0_18px_rgba(129,215,66,0.9)]"></span>
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-surface">Cycle HERO en direct</span>
+		                            </div>
+		                            <div class="absolute right-0 top-0 z-20 h-[232px] w-[min(360px,100%)]">
+		                            <article data-story-copy class="scroll-story-copy is-active absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">01 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Collecte des eaux pluviales</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">Le système capte l'eau de pluie avant qu'elle ne soit perdue en ruissellement. L'eau est dirigée vers une zone de collecte qui protège les cultures et réduit les risques d'inondation.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">02 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Filtration initiale</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">Avant le stockage, l'eau traverse une première filtration. Les feuilles, sédiments et impuretés sont retenus afin de protéger les tuyaux, les pompes et les réservoirs.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">03 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Stockage souterrain intelligent</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">L'eau filtrée est stockée sous terre dans une réserve compacte. Les fortes pluies deviennent ainsi une ressource disponible pendant les périodes sèches.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">04 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Mesure par capteurs</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">Des capteurs suivent l'humidité du sol, le niveau d'eau disponible et l'état du système. Ces données indiquent précisément quand irriguer.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">05 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Décision automatique</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">Le contrôleur analyse les mesures. Si le sol devient trop sec et que l'eau stockée est disponible, il active automatiquement la pompe ou les vannes.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">06 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Irrigation goutte-à-goutte</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">L'eau est distribuée directement près des racines grâce à un réseau de tuyaux goutte-à-goutte. Les plantes reçoivent uniquement ce dont elles ont besoin.</p>
+		                            </article>
+		                            <article data-story-copy class="scroll-story-copy absolute inset-0 rounded-lg border border-surface/10 bg-primary/38 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
+		                                <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">07 / 07</span>
+		                                <h3 class="font-headline text-[22px] leading-tight mt-3 mb-2">Réutilisation et résilience</h3>
+		                                <p class="font-body text-body-md text-primary-fixed-dim">Le cycle se referme: l'eau est captée, filtrée, stockée, surveillée puis réutilisée. Le système aide les espaces verts à résister aux inondations comme aux sécheresses.</p>
+		                            </article>
+		                            </div>
+		                        </div>
+		                    </div>
+				            </div>
+			            </div>
+		
+			            <div class="lg:hidden space-y-6">
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/01-rainwater-collection.png" alt="Collecte des eaux pluviales" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">01 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Collecte des eaux pluviales</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">Le système capte l'eau de pluie avant qu'elle ne soit perdue en ruissellement. L'eau est dirigée vers une zone de collecte qui protège les cultures et réduit les risques d'inondation.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/02-initial-filtration.png" alt="Filtration initiale" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">02 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Filtration initiale</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">Avant le stockage, l'eau traverse une première filtration. Les feuilles, sédiments et impuretés sont retenus afin de protéger les tuyaux, les pompes et les réservoirs.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/03-underground-storage.png" alt="Stockage souterrain intelligent" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">03 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Stockage souterrain intelligent</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">L'eau filtrée est stockée sous terre dans une réserve compacte. Les fortes pluies deviennent ainsi une ressource disponible pendant les périodes sèches.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/04-sensor-monitoring.png" alt="Mesure par capteurs" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">04 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Mesure par capteurs</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">Des capteurs suivent l'humidité du sol, le niveau d'eau disponible et l'état du système. Ces données indiquent précisément quand irriguer.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/05-automatic-control.png" alt="Décision automatique" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">05 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Décision automatique</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">Le contrôleur analyse les mesures. Si le sol devient trop sec et que l'eau stockée est disponible, il active automatiquement la pompe ou les vannes.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/06-drip-irrigation.png" alt="Irrigation goutte-à-goutte" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">06 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Irrigation goutte-à-goutte</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">L'eau est distribuée directement près des racines grâce à un réseau de tuyaux goutte-à-goutte. Les plantes reçoivent uniquement ce dont elles ont besoin.</p>
+		                </article>
+		                <article class="scroll-story-mobile-card rounded-lg border border-outline-variant/30 bg-surface/10 p-5">
+		                    <img src="assets/scroll-story/07-closed-loop-resilience.png" alt="Réutilisation et résilience" class="mb-5 w-full rounded-lg border border-outline-variant/30 object-cover">
+		                    <span class="font-body text-label-sm uppercase tracking-widest text-tertiary">07 / 07</span>
+		                    <h3 class="font-headline text-headline-md mt-3 mb-3">Réutilisation et résilience</h3>
+		                    <p class="font-body text-body-md text-primary-fixed-dim">Le cycle se referme: l'eau est captée, filtrée, stockée, surveillée puis réutilisée. Le système aide les espaces verts à résister aux inondations comme aux sécheresses.</p>
+		                </article>
+		            </div>
+	        </div>
+	    </section>
+	</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-surface-variant bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1440px] mx-auto px-12 py-16">
+<div>
+<div class="mb-6">
+                    <img src="hero-logo.png" alt="Logo HERO" class="h-14 w-auto object-contain opacity-80 hover:opacity-100 transition-opacity">
+                </div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                    © 2024 HERO - Hydro Environmental Resilience Optimization SARL. Casablanca, Maroc.
+                </p>
+</div>
+<div class="md:col-span-3 flex flex-wrap justify-end gap-8">
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html#confidentialite">Politique de Confidentialité</a>
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html#conditions">Conditions d'Utilisation</a>
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="assets/HERO-livre-blanc.txt" download>Télécharger le Livre Blanc</a>
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html">Contactez-nous</a>
+	</div>
+	</div>
+	</footer>
+		    <script>
+		        window.addEventListener("load", () => {
+		            const section = document.querySelector("[data-scroll-story-section]");
+		            const track = document.querySelector("[data-scroll-story-track]");
+		            const cinema = document.querySelector("[data-scroll-story-cinema]");
+		            const visuals = Array.from(document.querySelectorAll("[data-story-visual]"));
+		            const copies = Array.from(document.querySelectorAll("[data-story-copy]"));
+		            const markers = Array.from(document.querySelectorAll("[data-story-marker]"));
+		            const progress = document.querySelector("[data-story-progress]");
+		            const stepCount = Math.min(visuals.length, copies.length);
+		            let activeIndex = -1;
+		            let ticking = false;
+		            let scrollStart = 0;
+		            let scrollEnd = 1;
+		
+		            if (!section || !track || !cinema || !stepCount) return;
+		
+		            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		            const clamp = (value) => Math.max(0, Math.min(1, value));
+		            const calculateBounds = () => {
+		                const trackTop = track.getBoundingClientRect().top + window.scrollY;
+				                const stickyOffset = 56;
+		                scrollStart = trackTop - stickyOffset;
+		                scrollEnd = scrollStart + Math.max(1, track.offsetHeight - cinema.offsetHeight);
+		            };
+		            const setActiveStep = (index) => {
+		                const nextIndex = Math.max(0, Math.min(stepCount - 1, index));
+		                if (nextIndex === activeIndex && visuals[nextIndex]?.classList.contains("is-active")) return;
+		                activeIndex = nextIndex;
+	
+		                visuals.forEach((visual, visualIndex) => {
+		                    visual.classList.toggle("is-active", visualIndex === nextIndex);
+		                });
+		                copies.forEach((copy, copyIndex) => {
+		                    copy.classList.toggle("is-active", copyIndex === nextIndex);
+		                });
+			                markers.forEach((marker, markerIndex) => {
+			                    const isCurrent = markerIndex === nextIndex;
+			                    marker.classList.toggle("is-active", isCurrent);
+			                    marker.classList.toggle("bg-tertiary", isCurrent);
+			                    marker.classList.toggle("text-primary", isCurrent);
+			                    marker.classList.toggle("border-tertiary", isCurrent);
+			                    marker.classList.toggle("bg-primary", !isCurrent);
+			                    marker.classList.toggle("text-primary-fixed-dim", !isCurrent);
+			                    marker.classList.toggle("border-surface/25", !isCurrent);
+			                });
+		            };
+	
+		            const setProgress = (value) => {
+		                if (!progress) return;
+		                progress.style.transform = `scaleY(${clamp(value)})`;
+		            };
+		            const render = () => {
+		                ticking = false;
+		                if (window.innerWidth < 1024) return;
+		                calculateBounds();
+		                const progressValue = clamp((window.scrollY - scrollStart) / Math.max(1, scrollEnd - scrollStart));
+		                const phase = progressValue * (stepCount - 1);
+		                setProgress(progressValue);
+		                setActiveStep(Math.round(phase));
+		
+			            };
+		            const requestRender = () => {
+		                if (ticking) return;
+		                ticking = true;
+		                window.requestAnimationFrame(render);
+		            };
+		
+		            markers.forEach((marker) => {
+		                marker.addEventListener("click", () => {
+		                    const targetIndex = Number(marker.dataset.storyMarker);
+		                    if (Number.isNaN(targetIndex)) return;
+		                    const targetProgress = targetIndex / Math.max(1, stepCount - 1);
+		                    calculateBounds();
+		                    window.scrollTo({
+		                        top: scrollStart + (scrollEnd - scrollStart) * targetProgress,
+		                        behavior: prefersReducedMotion ? "auto" : "smooth"
+		                    });
+		                });
+		            });
+		
+		            calculateBounds();
+		            render();
+		            window.addEventListener("scroll", requestRender, { passive: true });
+		            window.addEventListener("resize", requestRender);
+		        });
+	    </script>
+	</body></html>
+
+

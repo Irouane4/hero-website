@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Découvrez HERO, une SARL AgriTech marocaine basée à Casablanca qui protège les cultures grâce à l'irrigation intelligente, au drainage, au stockage et à l'IoT agricole."/>
+<title>À Propos | HERO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#12204B",
+                        "secondary": "#1C74B6",
+                        "tertiary": "#81D742",
+                        "background": "#F2F5F7",
+                        "on-background": "#181C1E",
+                        "surface": "#FFFFFF",
+                        "on-surface": "#181C1E",
+                        "surface-variant": "#E0E3E5",
+                        "on-surface-variant": "#45464F",
+                        "outline": "#767680",
+                        "outline-variant": "#C6C6D0",
+                        "primary-container": "#12204B",
+                        "on-primary-container": "#7C88B9",
+                        "secondary-container": "#70B8FF",
+                        "on-secondary-container": "#004877",
+                        "tertiary-container": "#0F2900",
+                        "on-tertiary-container": "#4D9C00",
+                        "surface-container-low": "#F1F4F6",
+                        "surface-container": "#EBEEF0",
+                        "surface-container-high": "#E5E9EB",
+                        "surface-container-highest": "#E0E3E5",
+                        "surface-container-lowest": "#FFFFFF",
+                        "primary-fixed-dim": "#B8C4F9",
+                        "tertiary-fixed-dim": "#86DC47",
+                        "tertiary-fixed": "#A0F960"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "sm": "0.125rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "margin": "48px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline-xl, .font-headline-lg, .font-headline-md { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-12">
+<!-- TopNavBar Component -->
+<nav class="fixed top-0 w-full z-50 border-b border-surface-variant bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 md:px-12 py-1">
+<div class="flex-1 flex items-center">
+    <a href="index.html">
+        <img src="hero-logo.png" alt="Logo HERO" class="h-10 w-auto object-contain hover:scale-105 transition-transform">
+    </a>
+</div>
+<div class="hidden md:flex gap-8 items-center justify-center">
+<a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md transition-colors duration-200" href="index.html">Accueil</a>
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md transition-colors duration-200" href="about.html">À Propos</a>
+<a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex-1 hidden md:block"></div>
+</div>
+</nav>
+
+<main class="flex-grow">
+    <!-- About Hero Section -->
+    <section class="bg-primary text-surface py-24 border-b border-surface-variant relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0 50 Q 25 40, 50 50 T 100 50 V 100 H 0 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        <div class="relative z-10 max-w-container-max mx-auto px-margin">
+            <h1 class="font-headline text-headline-xl mb-6">HERO, de la terre à la solution</h1>
+            <p class="font-body text-body-lg text-primary-fixed-dim max-w-3xl">Hydro Environmental Resilience Optimization est une SARL AgriTech basée à la Faculté des Sciences Ben M'sik, Casablanca.</p>
+        </div>
+    </section>
+
+    <!-- Story Content -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-container-max mx-auto px-margin grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-secondary/10 text-secondary border border-secondary/20">
+                    <span class="material-symbols-outlined text-sm">water_drop</span>
+                    <span class="font-label-sm text-label-sm uppercase tracking-widest">Origines</span>
+                </div>
+	                <h2 class="font-headline text-headline-lg text-on-surface">Protéger les cultures contre les crises hydriques</h2>
+                <div class="font-body text-body-lg text-on-surface-variant leading-relaxed space-y-4">
+                    <p>
+	                        HERO conçoit et commercialise des solutions hydro-agricoles intelligentes pour optimiser l'irrigation, drainer l'excès d'eau, stocker l'eau récupérée et protéger les cultures contre les crises hydriques.
+                    </p>
+                    <p>
+	                        Notre mission est simple : offrir une solution solaire et connectée qui réduit la consommation d'eau, valorise l'eau excédentaire et reste adaptée aux réalités agricoles marocaines.
+                    </p>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-square rounded-lg bg-surface-container-high overflow-hidden border border-surface-variant">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2sWdrnZZ3Axg5KJE_UH2DdapANu_ShC946YTSxzr7i2HfRVCIeUucH62uvY3nGWdVuyxmIyLXMfSd0Nmvq9eNL8PnZowbV1sX_Jyl8EC4iRP2nOFl2_8MN030lKloQcsrx_pZTAzQl1TL40mp4R_pILW2fjbBg3kV4K4WEY7Nokh7lOPDzvookH3PXbnfgructajwHokC8xM1q1-jrF4Eg3AtTAQvyi-ZkV4V3fwW2LThViDxRvABD88zrDPavf3GpgclfYlT3Fvx" alt="Agriculture marocaine sous irrigation durable" class="w-full h-full object-cover grayscale-0 hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-tertiary text-on-tertiary p-8 rounded-lg shadow-xl max-w-xs">
+	                    <p class="font-body text-body-md font-medium italic">"From Soil to Solution - Un bouclier contre les crises hydriques."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Section -->
+    <section class="py-24 bg-background">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-surface p-6 rounded border border-surface-variant shadow-sm">
+                            <span class="material-symbols-outlined text-secondary text-3xl mb-4">settings_input_component</span>
+                            <h4 class="font-headline text-headline-md mb-2">Double Rôle</h4>
+                            <p class="font-body text-label-sm text-on-surface-variant">Drainage efficace et stockage stratégique intégrés.</p>
+                        </div>
+                        <div class="bg-surface p-6 rounded border border-surface-variant shadow-sm mt-8">
+                            <span class="material-symbols-outlined text-tertiary text-3xl mb-4">grass</span>
+                            <h4 class="font-headline text-headline-md mb-2">Résilience</h4>
+                            <p class="font-body text-label-sm text-on-surface-variant">Protection contre les inondations et les sécheresses.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 space-y-6">
+	                    <h2 class="font-headline text-headline-lg text-on-surface">Une innovation locale, solaire et autonome</h2>
+                    <p class="font-body text-body-lg text-on-surface-variant leading-relaxed">
+	                        HERO combine irrigation automatisée, drainage intelligent, stockage, énergie solaire et monitoring mobile. Cette intégration permet d'agir aussi bien pendant les périodes sèches que lors des épisodes de saturation du sol.
+                    </p>
+                    <div class="pt-8">
+	                         <a href="index.html#solution" class="px-8 py-4 bg-primary text-surface rounded font-label-md hover:bg-primary/90 transition-all inline-flex items-center gap-2">
+                            Voir nos solutions
+                            <span class="material-symbols-outlined">arrow_right_alt</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+	    </section>
+    <!-- Market Section -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="mb-14 max-w-3xl">
+                <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Marché & clients</span>
+                <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-4">Des usages adaptés au terrain marocain</h2>
+                <p class="font-body text-body-lg text-on-surface-variant">HERO s'adresse aux acteurs qui doivent économiser l'eau, sécuriser leurs cultures et prouver l'impact de leurs projets agricoles ou paysagers.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-5">
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">agriculture</span>
+                    <h3 class="font-headline text-headline-md mb-2">Petits agriculteurs</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Kit 100 m² avec formation pour réduire la facture d'eau.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">groups</span>
+                    <h3 class="font-headline text-headline-md mb-2">Coopératives</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Packs multi-kits et tableau de bord mutualisé.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">grass</span>
+                    <h3 class="font-headline text-headline-md mb-2">Serres & fermes pilotes</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">HERO Pro avec abonnement data et suivi avancé.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">account_balance</span>
+                    <h3 class="font-headline text-headline-md mb-2">Institutions & ONG</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Programmes pilotes et reporting d'impact.</p>
+                </div>
+                <div class="bg-background rounded-lg border border-surface-variant p-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl mb-4">park</span>
+                    <h3 class="font-headline text-headline-md mb-2">Espaces verts publics</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Solutions sur devis avec maintenance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas and Differentiation Section -->
+    <section class="py-24 bg-background">
+        <div class="max-w-container-max mx-auto px-margin">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Personas</span>
+                    <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-8">À qui HERO rend service</h2>
+                    <div class="space-y-4">
+                        <div class="bg-surface rounded-lg border border-surface-variant p-6">
+                            <h3 class="font-headline text-headline-md text-on-surface mb-2">Ahmed, agriculteur</h3>
+                            <p class="font-body text-body-md text-on-surface-variant">Il veut réduire sa facture d'eau et sécuriser une petite parcelle avec une solution simple.</p>
+                        </div>
+                        <div class="bg-surface rounded-lg border border-surface-variant p-6">
+                            <h3 class="font-headline text-headline-md text-on-surface mb-2">Nadia, coopérative</h3>
+                            <p class="font-body text-body-md text-on-surface-variant">Elle cherche une solution durable, mutualisée et pilotable pour plusieurs adhérents.</p>
+                        </div>
+                        <div class="bg-surface rounded-lg border border-surface-variant p-6">
+                            <h3 class="font-headline text-headline-md text-on-surface mb-2">Youssef, institution</h3>
+                            <p class="font-body text-body-md text-on-surface-variant">Il finance des projets agricoles résilients et a besoin de données d'impact.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="font-body text-label-sm uppercase tracking-widest text-secondary">Différenciation</span>
+                    <h2 class="font-headline text-headline-lg text-on-surface mt-3 mb-8">Pourquoi HERO se distingue</h2>
+                    <div class="bg-primary text-surface rounded-lg border border-outline-variant/30 p-8">
+                        <p class="font-body text-body-lg text-primary-fixed-dim mb-8">Les solutions classiques traitent souvent un seul problème. HERO combine irrigation, drainage, stockage, solaire et monitoring dans un même système.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-tertiary">check_circle</span>
+                                <p class="font-body text-body-md text-primary-fixed-dim">Moins de gaspillage qu'une irrigation gravitaire.</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-tertiary">check_circle</span>
+                                <p class="font-body text-body-md text-primary-fixed-dim">Plus complet qu'un goutte-à-goutte classique sans drainage ni stockage.</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-tertiary">check_circle</span>
+                                <p class="font-body text-body-md text-primary-fixed-dim">Plus adapté localement que des solutions importées trop coûteuses.</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-tertiary">check_circle</span>
+                                <p class="font-body text-body-md text-primary-fixed-dim">Plus intelligent qu'un drainage classique où l'eau récupérée est perdue.</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-tertiary">check_circle</span>
+                                <p class="font-body text-body-md text-primary-fixed-dim">Plus automatisé qu'une citerne rurale isolée.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	</main>
+
+<!-- Footer Component -->
+<footer class="w-full border-t border-surface-variant bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1440px] mx-auto px-12 py-16">
+<div>
+<div class="mb-6">
+	    <img src="hero-logo.png" alt="Logo HERO" class="h-14 w-auto object-contain opacity-80 hover:opacity-100 transition-opacity">
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+	                    © 2024 HERO - Hydro Environmental Resilience Optimization SARL. Casablanca, Maroc.
+                </p>
+</div>
+<div class="md:col-span-3 flex flex-wrap justify-end gap-8">
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html#confidentialite">Politique de Confidentialité</a>
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html#conditions">Conditions d'Utilisation</a>
+	<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="assets/HERO-livre-blanc.txt" download>Télécharger le Livre Blanc</a>
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-secondary underline transition-all ease-in-out duration-200" href="contact.html">Contactez-nous</a>
+</div>
+</div>
+</footer>
+</body></html>
+
+

@@ -1,0 +1,27 @@
+HERO - Hydro Environmental Resilience Optimization
+From Soil to Solution
+
+HERO est une solution AgriTech marocaine pour optimiser la gestion de l'eau dans les parcelles, serres, espaces verts et sites pilotes.
+
+Objectif
+Proteger les cultures contre deux risques opposes : le manque d'eau et l'exces d'eau. Le systeme combine irrigation automatisee, drainage intelligent, stockage de l'eau recuperee, energie solaire et suivi numerique.
+
+Composants principaux
+- Smart-Box HERO avec ESP32/Arduino et algorithme de decision.
+- Capteurs d'humidite du sol, niveau d'eau et pluie.
+- Pompes et electrovannes pour irrigation et drainage.
+- Reseau hydraulique avec goutte-a-goutte, drains et collecteurs.
+- Reservoir de 250 a 300 L pour l'eau recuperee.
+- Panneau solaire 50 W avec batterie.
+- Application mobile avec tableau de bord, alertes et historique.
+
+Offres indicatives
+- HERO Pilot 100 m2 : 10 900 DH.
+- HERO Standard 100 m2 : 11 900 DH.
+- HERO Pro : sur devis.
+- Abonnement data : 49 a 99 DH/mois.
+
+Contact
+Email : ilyaslqati@gmail.com
+Telephone : +212 6 96 10 28 37
+Adresse : Faculte des Sciences Ben M'sik, Casablanca, Maroc
